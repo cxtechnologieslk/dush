@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404
 
-Sitemap: https://amitytourssrilanka.com/sitemap.xml
+Sitemap: https://dushantourssrilanka.com/sitemap.xml
